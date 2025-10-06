@@ -1,0 +1,70 @@
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.csproj.AssemblyReference.cache
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmInventario.resources
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmPaginaPrincipal.resources
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.Properties.Resources.resources
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.csproj.GenerateResource.cache
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.csproj.CoreCompileInputs.cache
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\bin\Debug\vistas.exe.config
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\bin\Debug\vistas.exe
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\bin\Debug\vistas.pdb
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\bin\Debug\modelos.dll
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\bin\Debug\System.Data.SqlClient.dll
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\bin\Debug\modelos.pdb
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\bin\Debug\System.Data.SqlClient.xml
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.csproj.Up2Date
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.exe
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.pdb
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmAgregarProducto.resources
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmEmpleado.resources
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmLogin.resources
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmVentas.resources
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\vistas.exe.config
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\vistas.exe
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\vistas.pdb
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\modelos.dll
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\modelos.pdb
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.csproj.AssemblyReference.cache
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmAgregarProducto.resources
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmEmpleado.resources
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmInventario.resources
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmLogin.resources
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmPaginaPrincipal.resources
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmVentas.resources
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.Properties.Resources.resources
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.csproj.GenerateResource.cache
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.csproj.Up2Date
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.exe
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.pdb
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\vistas.exe.config
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\vistas.exe
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\vistas.pdb
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\modelos.dll
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\System.Data.SqlClient.dll
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\modelos.pdb
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\System.Data.SqlClient.xml
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.csproj.AssemblyReference.cache
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmAgregarProducto.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmEmpleado.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmInventario.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmLogin.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmPaginaPrincipal.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmVentas.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.Properties.Resources.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.csproj.GenerateResource.cache
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.csproj.CoreCompileInputs.cache
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.csproj.Up2Date
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.exe
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.pdb
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.frmBienvenida.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmPaginaPrincipalEmple.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.frmBienvenidaEmple.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmInventarioEmple.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmVentasEmple.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmAgregarProductoAlma.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.frmBienvenidaAlmacenista.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmInventarioAlmacenista.resources
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\vistas\obj\Debug\vistas.formularios.frmPaginaPrincipalAlmacenista.resources

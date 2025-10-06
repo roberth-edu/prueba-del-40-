@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA35FD8D-6530-416C-A74D-F8B81C8E4145}|modelos\\modelos.csproj|c:\\users\\rober\\onedrive\\desktop\\don pepito deme rico\\ejercicio 3\\modelos\\entidades\\empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA35FD8D-6530-416C-A74D-F8B81C8E4145}|modelos\\modelos.csproj|solutionrelative:modelos\\entidades\\empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmagregarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmagregarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmagregarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmagregarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|solutionrelative:vistas\\formularios\\frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\don pepito deme rico\\ejercicio 3\\vistas\\almacenista\\frmpaginaprincipalalmacenista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|solutionrelative:vistas\\almacenista\\frmpaginaprincipalalmacenista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|c:\\users\\rober\\onedrive\\desktop\\don pepito deme rico\\ejercicio 3\\vistas\\almacenista\\frmpaginaprincipalalmacenista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBDD8C75-A18B-48B0-9D1F-E9B77C024F12}|vistas\\vistas.csproj|solutionrelative:vistas\\almacenista\\frmpaginaprincipalalmacenista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 55,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Empleados.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\modelos\\Entidades\\Empleados.cs",
+              "RelativeDocumentMoniker": "modelos\\Entidades\\Empleados.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\modelos\\Entidades\\Empleados.cs",
+              "RelativeToolTip": "modelos\\Entidades\\Empleados.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T02:18:18.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmAgregarProducto.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmAgregarProducto.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmAgregarProducto.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmAgregarProducto.cs",
+              "RelativeToolTip": "vistas\\formularios\\frmAgregarProducto.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAApwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T02:11:56.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmAgregarProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmAgregarProducto.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmAgregarProducto.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmAgregarProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\formularios\\frmAgregarProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T02:11:46.25Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmEmpleado.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmEmpleado.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmEmpleado.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmEmpleado.cs",
+              "RelativeToolTip": "vistas\\formularios\\frmEmpleado.cs",
+              "ViewState": "AgIAAAQBAAAAAAAAAIAwwA0BAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T02:07:37.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmVentas.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmVentas.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmVentas.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmVentas.cs",
+              "RelativeToolTip": "vistas\\formularios\\frmVentas.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAAABkBAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T02:01:46.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmVentas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmVentas.cs",
+              "RelativeDocumentMoniker": "vistas\\formularios\\frmVentas.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\formularios\\frmVentas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\formularios\\frmVentas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T02:01:39.361Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmPaginaPrincipalAlmacenista.cs",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\almacenista\\frmPaginaPrincipalAlmacenista.cs",
+              "RelativeDocumentMoniker": "vistas\\almacenista\\frmPaginaPrincipalAlmacenista.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\almacenista\\frmPaginaPrincipalAlmacenista.cs",
+              "RelativeToolTip": "vistas\\almacenista\\frmPaginaPrincipalAlmacenista.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T01:48:24.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmPaginaPrincipalAlmacenista.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\almacenista\\frmPaginaPrincipalAlmacenista.cs",
+              "RelativeDocumentMoniker": "vistas\\almacenista\\frmPaginaPrincipalAlmacenista.cs",
+              "ToolTip": "C:\\Users\\rober\\OneDrive\\Desktop\\don pepito deme rico\\ejercicio 3\\vistas\\almacenista\\frmPaginaPrincipalAlmacenista.cs [Dise\u00F1o]",
+              "RelativeToolTip": "vistas\\almacenista\\frmPaginaPrincipalAlmacenista.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T01:45:11.1Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

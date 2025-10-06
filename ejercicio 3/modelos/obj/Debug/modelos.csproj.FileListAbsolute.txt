@@ -1,0 +1,28 @@
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\modelos\obj\Debug\modelos.csproj.AssemblyReference.cache
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\modelos\obj\Debug\modelos.csproj.CoreCompileInputs.cache
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\modelos\bin\Debug\modelos.dll
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\modelos\bin\Debug\modelos.pdb
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\modelos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\modelos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\modelos\obj\Debug\modelos.csproj.Up2Date
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\modelos\obj\Debug\modelos.dll
+C:\Users\rober\OneDrive\Desktop\ejercicio 3\modelos\obj\Debug\modelos.pdb
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\modelos\bin\Debug\modelos.dll
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\modelos\bin\Debug\modelos.pdb
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\modelos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\modelos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.csproj.AssemblyReference.cache
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.csproj.Up2Date
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.dll
+C:\Users\Estudiante\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.pdb
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\bin\Debug\modelos.dll
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\bin\Debug\modelos.pdb
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.csproj.AssemblyReference.cache
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.csproj.CoreCompileInputs.cache
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.csproj.Up2Date
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.dll
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\obj\Debug\modelos.pdb
+C:\Users\rober\OneDrive\Desktop\don pepito deme rico\ejercicio 3\modelos\bin\Debug\FontAwesome.Sharp.dll
